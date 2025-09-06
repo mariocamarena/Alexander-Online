@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000">
+  <defs>
+    <style>
+      .fill-main { fill: #a8b9c8; }
+      .stroke-main { stroke: #7f8da0; stroke-width: 10; }
+      .ring { stroke: #0b0f14; stroke-width: 140; fill: none; }
+    </style>
+  </defs>
+
+  <!-- Outer orbital ring (thick stroke; occluded by circles drawn after) -->
+  <circle cx="520" cy="500" r="430" class="ring" />
+
+  <!-- Central hub -->
+  <circle cx="440" cy="560" r="360" class="fill-main stroke-main" />
+
+  <!-- Satellites -->
+  <!-- Top-right -->
+  <circle cx="870" cy="170" r="140" class="fill-main stroke-main" />
+
+  <!-- Right (largest) -->
+  <circle cx="1040" cy="420" r="180" class="fill-main stroke-main" />
+
+  <!-- Bottom-right -->
+  <circle cx="860" cy="760" r="150" class="fill-main stroke-main" />
+
+  <!-- Bottom-left -->
+  <circle cx="220" cy="860" r="140" class="fill-main stroke-main" />
+
+  <!-- Outer thin guide ring to echo style -->
+  <circle cx="520" cy="500" r="470" fill="none" stroke="#90a0b2" stroke-width="8" />
+</svg>
+
